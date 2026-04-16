@@ -2,6 +2,7 @@ import { useState } from "react";
 import "./App.css";
 import { ReverseText } from "./ReverseText";
 import { getPokemon, type PokemonType } from "./pokemonApiService";
+import { PokemonDisplay } from "./PokemonDisplay";
 
 export default function App() {
   const [count, setCount] = useState(10);
@@ -29,6 +30,8 @@ export default function App() {
       >
         Load a Pokemon
       </button>
+      {/* <PokemonDisplay pokemon={pokemon}></PokemonDisplay> */}
+      {pokemon && <PokemonDisplay pokemon={pokemon}></PokemonDisplay>}
     </>
   );
 }
